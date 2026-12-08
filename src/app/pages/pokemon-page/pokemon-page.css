@@ -9,11 +9,12 @@
   display: inline-block;
   margin-bottom: 1rem;
   text-decoration: none;
-  color: inherit;
+  color: #cbd5e1;
 }
 
 .back-link:hover {
   text-decoration: underline;
+  color: #f8fafc;
 }
 
 .pokemon-detail {
@@ -22,10 +23,10 @@
   align-items: center;
   gap: 1rem;
   padding: 1.5rem;
-  border: 1px solid #e0e0e0;
+  border: 1px solid #263044;
   border-radius: 12px;
-  background-color: #ffffff;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  background-color: #151b28;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
 }
 
 .header {
@@ -35,13 +36,14 @@
 }
 
 .pokemon-id {
-  color: #666;
+  color: #94a3b8;
   font-size: 1.1rem;
 }
 
 .pokemon-name {
   margin: 0;
   text-transform: capitalize;
+  color: #f8fafc;
 }
 
 .pokemon-image {
@@ -58,7 +60,8 @@
 .type-badge {
   padding: 0.25rem 0.75rem;
   border-radius: 999px;
-  background-color: #f0f0f0;
+  background-color: #243047;
+  color: #e2e8f0;
   text-transform: capitalize;
   font-size: 0.9rem;
 }
@@ -66,7 +69,7 @@
 .measurements {
   display: flex;
   gap: 1.5rem;
-  color: #444;
+  color: #cbd5e1;
 }
 
 .stats {
@@ -75,6 +78,7 @@
 
 .stats h3 {
   margin: 0 0 0.5rem;
+  color: #f8fafc;
 }
 
 .stats ul {
@@ -90,14 +94,15 @@
   display: flex;
   justify-content: space-between;
   padding: 0.25rem 0;
-  border-bottom: 1px solid #f0f0f0;
+  border-bottom: 1px solid #263044;
 }
 
 .stat-name {
   text-transform: capitalize;
-  color: #555;
+  color: #94a3b8;
 }
 
 .stat-value {
   font-weight: 600;
+  color: #f8fafc;
 }

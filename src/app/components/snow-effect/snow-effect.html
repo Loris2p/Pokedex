@@ -1,0 +1,15 @@
+<div class="snow-container" aria-hidden="true">
+  @for (flake of flakes; track flake.id) {
+    <span
+      class="snowflake"
+      [style.left.%]="flake.left"
+      [style.font-size.rem]="flake.size"
+      [style.animation-duration.s]="flake.duration"
+      [style.animation-delay.s]="flake.delay"
+      [style.opacity]="flake.opacity"
+      [style.--drift.px]="flake.drift"
+    >
+      {{ flake.glyph }}
+    </span>
+  }
+</div>
