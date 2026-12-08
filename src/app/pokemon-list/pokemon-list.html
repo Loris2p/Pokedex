@@ -1,0 +1,11 @@
+@if (pokemons.isLoading()) {
+  <p>Chargement…</p>
+} @else if (pokemons.error()) {
+  <p>Erreur au chargement</p>
+} @else {
+  <div class="pokemon-grid">
+    @for (p of pokemons.value(); track p.id) {
+      <app-carte-pokemon [id]="p.id" [name]="p.name" />
+    }
+  </div>
+}
