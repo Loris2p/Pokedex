@@ -1,7 +1,10 @@
 import { Component, computed, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [
+    RouterLink
+  ],
   selector: 'app-carte-pokemon',
   styleUrl: './carte-pokemon.css',
   templateUrl: './carte-pokemon.html',

@@ -1,0 +1,41 @@
+<a routerLink="/" class="back-link">← Retour à la liste</a>
+
+@if (infos.isLoading()) {
+  <p>Chargement…</p>
+} @else if (isNotFound()) {
+  <p>Ce Pokémon n'existe pas.</p>
+} @else if (infos.error()) {
+  <p>Erreur lors du chargement du Pokémon.</p>
+} @else if (infos.value(); as pokemon) {
+  <article class="pokemon-detail">
+    <div class="header">
+      <span class="pokemon-id">{{ formattedId() }}</span>
+      <h2 class="pokemon-name">{{ pokemon.name }}</h2>
+    </div>
+
+    <img [src]="pokemon.image" [alt]="pokemon.name" class="pokemon-image" />
+
+    <div class="types">
+      @for (type of pokemon.types; track type) {
+        <span class="type-badge">{{ type }}</span>
+      }
+    </div>
+
+    <div class="measurements">
+      <span>Taille : {{ pokemon.height }} m</span>
+      <span>Poids : {{ pokemon.weight }} kg</span>
+    </div>
+
+    <section class="stats">
+      <h3>Statistiques</h3>
+      <ul>
+        @for (stat of pokemon.stats; track stat.name) {
+          <li>
+            <span class="stat-name">{{ stat.name }}</span>
+            <span class="stat-value">{{ stat.value }}</span>
+          </li>
+        }
+      </ul>
+    </section>
+  </article>
+}
