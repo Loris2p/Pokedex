@@ -45,10 +45,7 @@ export class PokemonNotFoundError extends Error {
   }
 }
 
-export async function getPokemonData(
-  slug: string,
-  signal?: AbortSignal,
-): Promise<PokemonDetail> {
+export async function getPokemonData(slug: string, signal?: AbortSignal): Promise<PokemonDetail> {
   const resp = await fetch(
     `${environment.apiUrl}/pokemon/${encodeURIComponent(slug.toLowerCase())}`,
     { signal },

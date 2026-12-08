@@ -1,6 +1,7 @@
-import { Component, computed, input, resource } from '@angular/core';
+import { Component, computed, input, resource, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { getPokemonData, PokemonNotFoundError } from '../../api';
+import { EquipeStore } from '../../equipe.store';
 
 @Component({
   imports: [RouterLink],
@@ -10,7 +11,7 @@ import { getPokemonData, PokemonNotFoundError } from '../../api';
 })
 export class PokemonPage {
   readonly slug = input.required<string>();
-
+  readonly equipe = inject(EquipeStore);
   readonly infos = resource({
     params: () => this.slug(),
     loader: ({ params: slug, abortSignal }) => getPokemonData(slug, abortSignal),
